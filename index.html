@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<title>云裳记 · 国风换装</title>
+<meta name="description" content="云裳记：三十七套汉唐宋明清民国衣裳，四处国风场景，自由搭配并生成专属定妆照。">
+<meta name="theme-color" content="#171310">
+<link rel="icon" type="image/jpeg" href="./assets/favicon.jpg">
+<link rel="apple-touch-icon" href="./assets/favicon.jpg">
+<link rel="stylesheet" href="./css/app.css">
+</head>
+<body>
+
+<div id="app">
+
+  <!-- 首页 -->
+  <section class="screen active" id="s-home">
+    <div class="home-top">
+      <div class="brand">
+        <span class="brand-seal">云</span>
+        <h1 class="brand-name">云裳记</h1>
+        <p class="brand-sub">挑一身衣裳，赴一场旧时的约</p>
+      </div>
+      <div class="theme-list" id="themeList"></div>
+      <p class="theme-tip" id="themeTip"></p>
+      <p class="unlock-line" id="unlockLine"></p>
+      <button class="btn primary big" id="startBtn" type="button">入 衣 橱</button>
+      <button class="btn ghost" id="homeFollowBtn" type="button" style="display:none">关注作者，解锁隐藏衣饰</button>
+    </div>
+    <footer class="home-foot">
+      <p>汉唐宋明清民国到今日，三十七套衣裳，四处风景，配成你的定妆照。</p>
+      <p class="dim">全部素材本地生成 · 打开即玩 · 不联网</p>
+    </footer>
+  </section>
+
+  <!-- 试衣间 -->
+  <section class="screen" id="s-dress">
+    <header class="bar">
+      <button class="icon-btn" id="backBtn" type="button" aria-label="返回">‹</button>
+      <div class="bar-title">
+        <strong id="dressTheme">上元灯会</strong>
+        <span id="dressThemeSub">火树银花</span>
+      </div>
+      <span class="try-line" id="tryLine">免费 3/3</span>
+    </header>
+
+    <div class="stage" id="stage">
+      <div class="stage-art" id="stageArt"></div>
+      <div class="stage-meta">
+        <p class="meta-line" id="metaLine"></p>
+        <p class="fit-desc" id="fitDesc"></p>
+      </div>
+    </div>
+
+    <div class="dock">
+      <div class="tabs" id="slotTabs"></div>
+      <div class="strip" id="strip"></div>
+      <div class="actions">
+        <button class="btn ghost small" id="randomBtn" type="button">随 机</button>
+        <button class="btn primary" id="settleBtn" type="button">定 妆</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- 结算 -->
+  <section class="screen" id="s-result">
+    <header class="bar">
+      <button class="icon-btn" id="homeBtn" type="button" aria-label="回首页">‹</button>
+      <div class="bar-title">
+        <strong id="resTheme">上元灯会</strong>
+        <span>今日定妆</span>
+      </div>
+      <span class="try-line">本次</span>
+    </header>
+
+    <div class="result-body">
+      <div class="score-row">
+        <span class="score-num" id="resScore">86</span>
+        <span class="score-unit">分</span>
+        <span class="stars" id="resStars"></span>
+      </div>
+      <p class="res-comment" id="resComment">配色有心思。</p>
+
+      <div class="card-wrap">
+        <p class="card-loading" id="cardLoading">正在装裱…</p>
+        <img class="card-img" id="cardImg" alt="搭配卡">
+      </div>
+      <p class="res-names" id="resNames"></p>
+
+      <div class="res-actions">
+        <button class="btn primary" id="saveBtn" type="button" disabled>保存定妆照</button>
+        <button class="btn ghost" id="noteBtn" type="button" style="display:none">发成笔记</button>
+        <button class="btn ghost" id="shareBtn" type="button" style="display:none">分享给朋友</button>
+        <button class="btn ghost" id="nextBtn" type="button">再搭一身</button>
+        <button class="btn tea" id="rewardBtn" type="button" style="display:none">赏作者一盏茶</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- 关注解锁弹层 -->
+  <div class="modal" id="unlockModal">
+    <div class="modal-card">
+      <span class="modal-seal">藏</span>
+      <h3>衣橱深处还有几件</h3>
+      <p id="unlockMsg">关注作者，继续定妆，并解锁隐藏衣饰</p>
+      <ul class="modal-list">
+        <li>解锁明制嫁衣 · 唐制嫁衣</li>
+        <li>解锁民国倒大袖 · 改良旗袍</li>
+        <li>解锁绛紫披风 · 雪青氅衣</li>
+        <li>解锁鎏金灯笼簪</li>
+        <li>不限次自由定妆</li>
+      </ul>
+      <button class="btn primary" id="unlockFollowBtn" type="button">关注并解锁</button>
+      <button class="btn text" id="unlockCloseBtn" type="button">以后再说</button>
+    </div>
+  </div>
+
+  <div class="toast" id="toast"></div>
+</div>
+
+<script src="./js/data.js"></script>
+<script src="./js/art.js"></script>
+<script src="./js/xhs.js"></script>
+<script src="./js/card.js"></script>
+<script src="./js/app.js"></script>
+</body>
+</html>
