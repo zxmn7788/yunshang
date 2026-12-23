@@ -144,7 +144,7 @@
         ctx.font = '20px serif';
         ctx.fillStyle = '#a08c6e';
         ctx.textAlign = 'left';
-        ctx.fillText('小红书小工具 · 云裳记', imgX, H - 46);
+        ctx.fillText('云裳记 · 国风换装', imgX, H - 46);
         ctx.textAlign = 'right';
         ctx.fillText('第 ' + r.round + ' 次定妆', W - imgX, H - 46);
 
